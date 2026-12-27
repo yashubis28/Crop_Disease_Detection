@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Crop Disease Detection API
 
 A FastAPI service that accepts crop images, checks and resizes them, requests a
@@ -105,3 +106,7 @@ git push -u origin main
 
 Replace the remote URL with your own repository URL. Confirm `git status`
 contains no secrets or private images before committing or pushing.
+=======
+# Crop_Disease_Detection
+This API allows users to detect crop diseases using AI models. Users can upload images of crops, and the API will analyse the images to identify potential diseases and provide recommendations for treatment.
+>>>>>>> a077151c67095ca11fb2c1fb56e252c4ed59e4fd
