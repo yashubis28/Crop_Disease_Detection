@@ -1,0 +1,9 @@
+fastapi
+httpx
+ollama
+Pillow
+PyMySQL
+python-dotenv
+python-multipart
+sqlmodel
+uvicorn[standard]
